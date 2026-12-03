@@ -1,24 +1,28 @@
 ---
-document_id: "university_library_and_information_science_en:sources"
-series_id: "university_library_and_information_science_en:_index"
-series_part: 34
-document_version: "1.0.6"
-created: "2026-11-29"
-updated: "2026-11-30"
-title: "Sources"
-author: "Stephan Kühn"
-document_type: "Sources"
-project_name: "Learning Courses"
-course: "Library and Information Science"
-language: "en"
-group: "Sources"
-study_level: "Bachelor foundations"
-study_role: "References"
-categories: ["Education/Learning Courses", "University/Library and Information Science"]
-keywords: ["Library and Information Science", "Sources"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-library-and-information-science-en"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_library_and_information_science_en:sources
+series_id: university_library_and_information_science_en:_index
+series_part: 37
+document_version: 1.0.7
+created: '2026-11-29'
+updated: '2026-12-03'
+title: Sources
+author: Stephan Kühn
+document_type: Sources
+project_name: Learning Courses
+course: Library and Information Science
+language: en
+group: Sources
+study_level: Bachelor foundations
+study_role: References
+categories:
+- Education/Learning Courses
+- University/Library and Information Science
+keywords:
+- Library and Information Science
+- Sources
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-library-and-information-science-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Sources {#sources}
@@ -110,3 +114,10 @@ University documents establish curriculum orientation; they are not individual e
 
 - [Microsoft Learn – Understand star schema](https://learn.microsoft.com/power-bi/guidance/star-schema) · Dimensions, facts and grain; original SQL lab · Used in: [M13-L01](30-M13-L01.md) · Last accessed: 2026-11-30
 
+- [Library of Congress – MARC 21 Holdings: 852 Location](https://www.loc.gov/marc/holdings/hd852.html) · Field definition and subfields $a, $b, $h, $t, $z; location model · Used in: [M16-L1](30-M16-L01.md) · Last accessed: 2026-12-03
+- [Library of Congress – MARC 21 Holdings: 866 Textual Holdings](https://www.loc.gov/marc/holdings/hd866.html) · Field definition; textual holdings statements · Used in: [M16-L1](30-M16-L01.md) · Last accessed: 2026-12-03
+- [Library of Congress – MARC 21 Holdings: 866–868 General Information](https://www.loc.gov/marc/holdings/hd866868.html) · Indicators and subfields, non-standard notation · Used in: [M16-L1](30-M16-L01.md) · Last accessed: 2026-12-03
+- [Library of Congress – Risk Management](https://www.loc.gov/preservation/emergprep/insurancemain.html) · Collection risk assessment · Used in: [M16-L2](30-M16-L02.md) · Last accessed: 2026-12-03
+- [Library of Congress – Preparedness](https://www.loc.gov/preservation/emergprep/plan/index.html) · Emergency preparedness and responsibilities · Used in: [M16-L2](30-M16-L02.md) · Last accessed: 2026-12-03
+- [Library of Congress – Response and Recovery](https://www.loc.gov/preservation/emergprep/recovery.html) · Safety priority and recovery · Used in: [M16-L2](30-M16-L02.md) · Last accessed: 2026-12-03
+- [Kunze et al. – RFC 8493: The BagIt File Packaging Format (V1.0)](https://datatracker.ietf.org/doc/html/rfc8493) · Sections 2.1, 2.2, 3, 5; structure, manifest, completeness and integrity · Used in: [M16-L3](30-M16-L03.md) · Last accessed: 2026-12-03

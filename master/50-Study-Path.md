@@ -1,24 +1,28 @@
 ---
-document_id: "university_library_and_information_science_en:study-path"
-series_id: "university_library_and_information_science_en:_index"
-series_part: 33
-document_version: "1.0.6"
-created: "2026-11-29"
-updated: "2026-11-30"
-title: "Study path"
-author: "Stephan Kühn"
-document_type: "Study path"
-project_name: "Learning Courses"
-course: "Library and Information Science"
-language: "en"
-group: "Study path"
-study_level: "Bachelor foundations"
-study_role: "Orientation"
-categories: ["Education/Learning Courses", "University/Library and Information Science"]
-keywords: ["Library and Information Science", "Study path"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-library-and-information-science-en"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_library_and_information_science_en:study-path
+series_id: university_library_and_information_science_en:_index
+series_part: 36
+document_version: 1.0.7
+created: '2026-11-29'
+updated: '2026-12-03'
+title: Study path
+author: Stephan Kühn
+document_type: Study path
+project_name: Learning Courses
+course: Library and Information Science
+language: en
+group: Study path
+study_level: Bachelor foundations
+study_role: Orientation
+categories:
+- Education/Learning Courses
+- University/Library and Information Science
+keywords:
+- Library and Information Science
+- Study path
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-library-and-information-science-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Study path {#study-path}
@@ -56,6 +60,10 @@ Also check [the SHACL application profile](30-M04-L02.md), [linguistic search an
 **Methodological practice:** Run the [transaction lab](30-M04-L01.md), work through the [paired t-test](30-M11-L02.md) and compare two initialisations in the [k-means lab](30-M13-L01.md). For each, document assumptions, calculations, output and limitations.
 
 **Data integration and analysis:** Complete the [XML ETL lab](30-M04-L01.md) before the [warehouse and OLAP lab](30-M13-L01.md). Reconcile input and output counts, check the grain and explain missing observations.
+
+- [M16 – Advanced holdings and preservation practice](30-M16-L01.md)
+
+**Holdings and preservation elective:** M16-L1/L2 extend bachelor applications; M16-L3 applies M7/M11/M12 to an executable ingest lab. Complete the module before the M15 project if choosing a preservation topic. For the bachelor–master bridge, check data modelling, file handling, checksums, documentation and rights; revisit M4, M7 and M11 as needed. Supervised restoration and real emergency drills are outside self-study.
 
 ## Completion criteria {#S3}
 

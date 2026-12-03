@@ -1,31 +1,35 @@
 ---
-document_id: "university_library_and_information_science_en:_index"
-series_id: "university_library_and_information_science_en:_index"
+document_id: university_library_and_information_science_en:_index
+series_id: university_library_and_information_science_en:_index
 series_part: 2
-document_version: "1.0.0"
-created: "2026-11-29"
-updated: "2026-11-29"
-title: "Course overview – Library and Information Science"
-author: "Stephan Kühn"
-document_type: "Companion material"
-project_name: "Learning Courses"
-course: "Library and Information Science"
-language: "en"
-group: "Companion materials"
-study_level: "Bachelor foundations"
-study_role: "Core/foundations"
-categories: ["Education/Learning Courses", "University/Library and Information Science"]
-keywords: ["Library and Information Science", "Course overview – Library and Information Science"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-library-and-information-science-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.1
+created: '2026-11-29'
+updated: '2026-12-03'
+title: Course overview – Library and Information Science
+author: Stephan Kühn
+document_type: Companion material
+project_name: Learning Courses
+course: Library and Information Science
+language: en
+group: Companion materials
+study_level: Bachelor foundations
+study_role: Core/foundations
+categories:
+- Education/Learning Courses
+- University/Library and Information Science
+keywords:
+- Library and Information Science
+- Course overview – Library and Information Science
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-library-and-information-science-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – Library and Information Science {#kurseinstieg}
 
 ## Audience and objectives {#S1}
 
-University-level self-study for learners with secondary-school knowledge, reading skills, elementary mathematics and basic computer literacy. Objectives are to analyse information services, describe resources, assess search systems and design an independent research project. This course contains 15 modules and 30 lessons; it awards no qualification or ECTS credits.
+University-level self-study for learners with secondary-school knowledge, reading skills, elementary mathematics and basic computer literacy. Objectives are to analyse information services, describe resources, assess search systems and design an independent research project. This course contains 16 modules and 33 lessons; it awards no qualification or ECTS credits.
 
 ## Modules and lessons {#S2}
 
@@ -134,6 +138,14 @@ University-level self-study for learners with secondary-school knowledge, readin
 - [M15-L1 – Practice project: evaluate a small information service](30-M15-L01.md) · Plan and document an integrated project with testable deliverables.
 - [M15-L2 – Final research, report and defence](30-M15-L02.md) · Design an independent research study with transparent evidence.
 
+### M16 – Advanced holdings and preservation practice
+
+**Bachelor advanced / Master advanced**
+
+- [M16-L1 – Holdings, items and serial gaps](30-M16-L01.md) · Determine availability from bibliographic, holdings and item data and represent gaps without false completeness claims.
+- [M16-L2 – Physical collection preservation and emergency planning](30-M16-L02.md) · Prioritise collection risks and create a testable emergency plan for a library.
+- [M16-L3 – BagIt ingest packages and reproducible fixity checking](30-M16-L03.md) · Create and check a minimal BagIt package and distinguish completeness, byte integrity and authenticity.
+
 ## Study route {#S3}
 
-M1–M10 form the foundations and applications route; M11 connects data and research methods to M12–M15. Advanced profiles: digital scholarship (M7/M12/M14), search systems (M4–M6/M13), organisations and participation (M2/M9/M10). M15 integrates all profiles. See the [study path](50-Study-Path.md) and [sources](60-Sources.md).
+M1–M10 form the foundations and applications route; M11 connects data and research methods to M12–M15. Advanced profiles: digital scholarship (M7/M12/M14), search systems (M4–M6/M13), organisations and participation (M2/M9/M10). M15 integrates all profiles. M16 extends holdings and preservation practice as an elective profile; complete L1/L2 after M3/M7/M10 and L3 after M11/M12. See the [study path](50-Study-Path.md) and [sources](60-Sources.md).
