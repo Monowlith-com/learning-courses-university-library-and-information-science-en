@@ -2,9 +2,9 @@
 document_id: university_library_and_information_science_en:_index
 series_id: university_library_and_information_science_en:_index
 series_part: 2
-document_version: 1.0.1
+document_version: "1.0.2"
 created: '2026-11-29'
-updated: '2026-12-03'
+updated: "2026-12-04"
 title: Course overview – Library and Information Science
 author: Stephan Kühn
 document_type: Companion material
@@ -29,7 +29,7 @@ license: CC BY-NC-SA 4.0 International
 
 ## Audience and objectives {#S1}
 
-University-level self-study for learners with secondary-school knowledge, reading skills, elementary mathematics and basic computer literacy. Objectives are to analyse information services, describe resources, assess search systems and design an independent research project. This course contains 16 modules and 33 lessons; it awards no qualification or ECTS credits.
+University-level self-study for learners with secondary-school knowledge, reading skills, elementary mathematics and basic computer literacy. Objectives are to analyse information services, describe resources, assess search systems and design an independent research project. This course contains 19 modules and 42 lessons; it awards no qualification or ECTS credits.
 
 ## Modules and lessons {#S2}
 
@@ -145,6 +145,30 @@ University-level self-study for learners with secondary-school knowledge, readin
 - [M16-L1 – Holdings, items and serial gaps](30-M16-L01.md) · Determine availability from bibliographic, holdings and item data and represent gaps without false completeness claims.
 - [M16-L2 – Physical collection preservation and emergency planning](30-M16-L02.md) · Prioritise collection risks and create a testable emergency plan for a library.
 - [M16-L3 – BagIt ingest packages and reproducible fixity checking](30-M16-L03.md) · Create and check a minimal BagIt package and distinguish completeness, byte integrity and authenticity.
+
+### M17 – Information instruction
+
+**Level:** Bachelor · Elective
+
+- [M17-L1 – Learning objective analysis](30-M17-L01.md)
+- [M17-L2 – Instructional design](30-M17-L02.md)
+- [M17-L3 – Evaluating instruction](30-M17-L03.md)
+
+### M18 – Information society
+
+**Level:** Bachelor · Elective
+
+- [M18-L1 – Information inequality](30-M18-L01.md)
+- [M18-L2 – Information policy](30-M18-L02.md)
+- [M18-L3 – Digital public sphere](30-M18-L03.md)
+
+### M19 – Information economics
+
+**Level:** Master · Elective
+
+- [M19-L1 – Market structures](30-M19-L01.md)
+- [M19-L2 – Licence economics](30-M19-L02.md)
+- [M19-L3 – Economic evaluation](30-M19-L03.md)
 
 ## Study route {#S3}
 

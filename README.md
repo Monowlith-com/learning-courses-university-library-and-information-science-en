@@ -9,8 +9,8 @@ Structured learning course in English.
 ![language](https://img.shields.io/badge/language-EN-blue?style=flat-square)
 ![level](https://img.shields.io/badge/level-university-blue?style=flat-square)
 ![subject](https://img.shields.io/badge/subject-Library%20and%20Information%20Science-blue?style=flat-square)
-![modules](https://img.shields.io/badge/modules-16-blue?style=flat-square)
-![lessons](https://img.shields.io/badge/lessons-33-blue?style=flat-square)
+![modules](https://img.shields.io/badge/modules-19-blue?style=flat-square)
+![lessons](https://img.shields.io/badge/lessons-42-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
 ![Last commit](https://img.shields.io/github/last-commit/monowlith-com/learning-courses-university-library-and-information-science-en?style=flat-square)
 
@@ -22,7 +22,7 @@ Structured learning course in English.
 
 ## Overview
 
-This course contains 33 lessons in 16 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
+This course contains 42 lessons in 19 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
 
 ## Contents
 

@@ -1,10 +1,10 @@
 ---
 document_id: university_library_and_information_science_en:sources
 series_id: university_library_and_information_science_en:_index
-series_part: 37
-document_version: 1.0.7
+series_part: 46
+document_version: "1.0.8"
 created: '2026-11-29'
-updated: '2026-12-03'
+updated: "2026-12-04"
 title: Sources
 author: Stephan Kühn
 document_type: Sources
@@ -98,7 +98,7 @@ University documents establish curriculum orientation; they are not individual e
 
 - [SQLite – EXPLAIN QUERY PLAN](https://www.sqlite.org/eqp.html) · Section 1; SCAN/SEARCH and index use · Used in: [M04-L01](30-M04-L01.md) · Last accessed: 2026-11-30
 
-- [NIST/SEMATECH – Analysis of paired observations](https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm) · Paired differences and t-test; original synthetic mini-study · Used in: [M11-L02](30-M11-L02.md) · Last accessed: 2026-11-30
+- [NIST/SEMATECH – Analysis of paired observations](https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm) · Paired differences and t-test; original synthetic mini-study · Used in: [M11-L02](30-M11-L02.md) · Last accessed: 2026-12-04 · Definition of paired before/after measurements; not evidence of causality · [M17-L03](30-M17-L03.md)
 
 - [scikit-learn – Clustering](https://scikit-learn.org/stable/modules/clustering.html) · Section 2.3.2; objective, initialisation and limitations; original mini-collection · Used in: [M13-L01](30-M13-L01.md) · Last accessed: 2026-11-30
 
@@ -121,3 +121,31 @@ University documents establish curriculum orientation; they are not individual e
 - [Library of Congress – Preparedness](https://www.loc.gov/preservation/emergprep/plan/index.html) · Emergency preparedness and responsibilities · Used in: [M16-L2](30-M16-L02.md) · Last accessed: 2026-12-03
 - [Library of Congress – Response and Recovery](https://www.loc.gov/preservation/emergprep/recovery.html) · Safety priority and recovery · Used in: [M16-L2](30-M16-L02.md) · Last accessed: 2026-12-03
 - [Kunze et al. – RFC 8493: The BagIt File Packaging Format (V1.0)](https://datatracker.ietf.org/doc/html/rfc8493) · Sections 2.1, 2.2, 3, 5; structure, manifest, completeness and integrity · Used in: [M16-L3](30-M16-L03.md) · Last accessed: 2026-12-03
+
+## Curriculum references for the extensions {#S2}
+
+- [Humboldt-Universität zu Berlin – LIS Study Guide: BWP1 Informationsdidaktik](https://ibi.pages.cms.hu-berlin.de/lis-study-guide/guide/studiengaenge/ba/modulbeschreibungen/) · Curriculum orientation; explanations and exercises independently authored · Last accessed: 2026-12-04 · [M17-L01](30-M17-L01.md), [M17-L02](30-M17-L02.md), [M17-L03](30-M17-L03.md)
+
+- [Humboldt-Universität zu Berlin – LIS Study Guide: BWP3 Information und Gesellschaft](https://ibi.pages.cms.hu-berlin.de/lis-study-guide/guide/studiengaenge/ba/modulbeschreibungen/) · Curriculum orientation; explanations and exercises independently authored · Last accessed: 2026-12-04 · [M18-L01](30-M18-L01.md), [M18-L02](30-M18-L02.md), [M18-L03](30-M18-L03.md)
+
+- [DAAD – HU Berlin, MA LIS Fernstudium](https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/detail/humboldt-universitaet-zu-berlin-bibliotheks-und-informationswissenschaft-w6983/?hec-id=w6983) · Curriculum orientation (not evidence for every technical claim); examples and exercises independently authored · Last accessed: 2026-12-04 · [M19-L01](30-M19-L01.md), [M19-L02](30-M19-L02.md), [M19-L03](30-M19-L03.md)
+
+## Subject references for the extension {#S3}
+
+- [COUNTER Code of Practice Release 5.1 – 4.4 Item Reports](https://cop5.countermetrics.org/en/5.1/04-reports/04-item-reports.html) · Distinct request metrics and report filters, not evidence for licensing law · Last accessed: 2026-12-04 · [M19-L02](30-M19-L02.md)
+
+- [Universität Konstanz – Teaching toolbox: Prüfungen konzipieren](https://www.uni-konstanz.de/en/asd/infopool/toolbox-lehre/pruefungen-konzipieren/) · Constructive alignment: coordination of teaching, learning and assessment · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M17-L01](30-M17-L01.md), [M17-L02](30-M17-L02.md)
+
+- [Carnegie Mellon University – Align Assessments, Objectives, Instructional Strategies](https://www.cmu.edu/teaching/assessment/basics/alignment.html) · Alignment of objectives, learning activities and assessment; task types · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M17-L01](30-M17-L01.md), [M17-L02](30-M17-L02.md)
+
+- [ITU – Global Connectivity Report 2025](https://www.itu.int/itu-d/reports/statistics/global-connectivity-report-2025/) · Access barriers involving cost, devices and skills; not evidence for the synthetic figures · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M18-L01](30-M18-L01.md)
+
+- [UNESCO – Internet Governance Glossary](https://www.unesco.org/en/internet-governance/internet-governance-glossary) · Sections 5.5–5.7: digital divide, policy environment and capacity building · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M18-L01](30-M18-L01.md), [M18-L02](30-M18-L02.md)
+
+- [UNESCO – Guidelines for the governance of digital platforms](https://www.unesco.org/en/articles/guidelines-governance-digital-platforms?hub=687) · Introduction: freedom of information and multi-stakeholder participation; not ranking measurement data · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M18-L02](30-M18-L02.md), [M18-L03](30-M18-L03.md)
+
+- [European Union – Regulation (EU) 2022/1925 (Digital Markets Act)](https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1737128367351&uri=CELEX:32022R1925) · Recitals 2–3: economies of scale, network effects and lock-in in core platform services; not a general legal determination · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M19-L01](30-M19-L01.md)
+
+- [European Commission – Life-cycle costing](https://green-forum.ec.europa.eu/green-business/green-public-procurement/life-cycle-costing_en) · Life-cycle costs beyond the purchase price; procurement context · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M19-L03](30-M19-L03.md)
+
+- [OpenStax – Principles of Finance, 9.1 Timing of Cash Flows](https://openstax.org/books/principles-finance/pages/9-1-timing-of-cash-flows) · Present value: discounting cash flows over time · Last accessed: 2026-12-04 · Content verified: 2026-12-04 · [M19-L03](30-M19-L03.md)

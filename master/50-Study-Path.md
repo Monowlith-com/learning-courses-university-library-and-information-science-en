@@ -1,10 +1,10 @@
 ---
 document_id: university_library_and_information_science_en:study-path
 series_id: university_library_and_information_science_en:_index
-series_part: 36
-document_version: 1.0.7
+series_part: 45
+document_version: "1.0.8"
 created: '2026-11-29'
-updated: '2026-12-03'
+updated: "2026-12-04"
 title: Study path
 author: Stephan Kühn
 document_type: Study path
@@ -68,3 +68,11 @@ Also check [the SHACL application profile](30-M04-L02.md), [linguistic search an
 ## Completion criteria {#S3}
 
 Explain concepts without prompts, recompute examples independently, check sources and document the final project with data, search tasks, test report and reflection. [Course overview](20-Overview.md) · [Sources](60-Sources.md).
+
+## Additional elective and bridge profiles {#S4}
+
+Take M17 after M2/M6, M18 after M9, and M19 after M10/M11; elective profiles can inform the M15 research project.
+
+- [M17 – Information instruction](30-M17-L01.md) · Bachelor · Elective
+- [M18 – Information society](30-M18-L01.md) · Bachelor · Elective
+- [M19 – Information economics](30-M19-L01.md) · Master · Elective
